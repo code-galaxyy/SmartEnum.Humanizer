@@ -7,6 +7,15 @@
 	<Description>A lightweight SmartEnum base class with built-in humanization and metadata support.</Description>
 	<PackageTags>enum;smartenum;humanizer;utilities</PackageTags>
 	<Version>1.0.0</Version>
+	<PackageLicenseExpression>MIT</PackageLicenseExpression>
+	<PackageReadmeFile>readme.md</PackageReadmeFile>
   </PropertyGroup>
+
+  <ItemGroup>
+    <!--<None Update="docs\README.md">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>-->
+	<None Include="docs\readme.md" Pack="true" PackagePath="\"/>
+  </ItemGroup>
 
 </Project>
