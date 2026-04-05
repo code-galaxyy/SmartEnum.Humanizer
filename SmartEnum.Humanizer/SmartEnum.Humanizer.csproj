@@ -11,10 +11,7 @@
 	<PackageReadmeFile>readme.md</PackageReadmeFile>
   </PropertyGroup>
 
-  <ItemGroup>
-    <!--<None Update="docs\README.md">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>-->
+  <ItemGroup>    
 	<None Include="docs\readme.md" Pack="true" PackagePath="\"/>
   </ItemGroup>
 
